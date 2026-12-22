@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "android": { "min_build": 0, "latest_build": 0 },
+  "ios": { "min_build": 0, "latest_build": 0 },
+  "fleetcentinel": { "show_dialog": false, "show_in_login": true }
+}
