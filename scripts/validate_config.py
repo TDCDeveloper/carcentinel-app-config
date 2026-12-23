@@ -40,5 +40,8 @@ if not isinstance(fleet, dict):
 for key in ("show_dialog", "show_in_login"):
     if not isinstance(fleet.get(key), bool):
         fail(f"fleetcentinel.{key} debe ser true o false")
+blocking = fleet.get("dialog_blocking")
+if blocking is not None and not isinstance(blocking, bool):
+    fail("fleetcentinel.dialog_blocking debe ser true o false")
 
 print("app_config.json válido")

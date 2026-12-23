@@ -11,6 +11,7 @@ URL: https://tdcdeveloper.github.io/carcentinel-app-config/app_config.json
 | `android/ios.latest_build` | Builds menores ven un aviso opcional |
 | `fleetcentinel.show_dialog` | Diálogo de FleetCentinel en Home para sesiones Fleet |
 | `fleetcentinel.show_in_login` | Tab camión del login: descarga (`true`) o formulario (`false`) |
+| `fleetcentinel.dialog_blocking` | Home: `true` el diálogo no se puede cerrar. Ausente o `false`: descartable |
 
 El build es el número tras `+` en `pubspec.yaml` (p. ej. `2.7.2+268` → `268`).
 
